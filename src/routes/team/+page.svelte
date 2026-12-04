@@ -43,6 +43,13 @@
 	import raziye from '$lib/assets/portraits/raziye/raziye.webp';
 	import raziye500 from '$lib/assets/portraits/raziye/raziye-500.webp';
 	import raziye250 from '$lib/assets/portraits/raziye/raziye-250.webp';
+	import eliasMini from '$lib/assets/portraits/elias/elias-mini.webp';
+	import elias from '$lib/assets/portraits/elias/elias.webp';
+	import elias500 from '$lib/assets/portraits/elias/elias-500.webp';
+	import elias250 from '$lib/assets/portraits/elias/elias-250.webp';
+	import timmyMini from '$lib/assets/portraits/timmy/timmy-mini.webp';
+	import timmy from '$lib/assets/portraits/timmy/timmy.webp';
+	import timmy250 from '$lib/assets/portraits/timmy/timmy-250.webp';
 </script>
 
 <svelte:head>
@@ -201,6 +208,32 @@
 								loading="lazy"
 							/>
 							<p class="mb-0">Raziye</p>
+						</div>
+						<div class="col-md-4 text-center d-flex flex-column align-items-center">
+							<ProgressiveImage
+								previewSrc={eliasMini}
+								fullSrc={elias}
+								srcset="{elias} 1000w, {elias500} 500w, {elias250} 250w"
+								alt="Portrait von Elias"
+								aspectRatio="1/1"
+								class="rounded-circle img-fluid mb-2"
+								style="width: 200px; height: 200px; object-fit: cover;"
+								loading="lazy"
+							/>
+							<p class="mb-0">Elias</p>
+						</div>
+						<div class="col-md-4 text-center d-flex flex-column align-items-center">
+							<ProgressiveImage
+								previewSrc={timmyMini}
+								fullSrc={timmy}
+								srcset="{timmy} 442w, {timmy250} 250w"
+								alt="Portrait von Timothy"
+								aspectRatio="1/1"
+								class="rounded-circle img-fluid mb-2"
+								style="width: 200px; height: 200px; object-fit: cover;"
+								loading="lazy"
+							/>
+							<p class="mb-0">Timothy</p>
 						</div>
 					</div>
 					<NextPageButton href="/sponsors/" text={m.go_to_sponsors_button()} />
