@@ -106,7 +106,24 @@
 								loading="lazy"
 							/>
 							<p class="mb-0">Jakob</p>
+							<p class="mb-0 small text-muted">{m.team_role_chair_of_organization()}</p>
 						</div>
+						<div class="col-md-4 text-center d-flex flex-column align-items-center">
+							<ProgressiveImage
+								previewSrc={lisaMini}
+								fullSrc={lisa}
+								srcset="{lisa} 1000w, {lisa500} 500w, {lisa250} 250w"
+								alt="Portrait von Lisa"
+								aspectRatio="1/1"
+								class="rounded-circle img-fluid mb-2"
+								style="width: 200px; height: 200px; object-fit: cover;"
+								loading="lazy"
+							/>
+							<p class="mb-0">Lisa</p>
+							<p class="mb-0 small text-muted">{m.team_role_chair_of_outreach()}</p>
+						</div>
+					</div>
+					<div class="row justify-content-center mb-4 gy-4">
 						<div class="col-md-4 text-center d-flex flex-column align-items-center">
 							<ProgressiveImage
 								previewSrc={tunaMini}
@@ -145,19 +162,6 @@
 								loading="lazy"
 							/>
 							<p class="mb-0">Luca</p>
-						</div>
-						<div class="col-md-4 text-center d-flex flex-column align-items-center">
-							<ProgressiveImage
-								previewSrc={lisaMini}
-								fullSrc={lisa}
-								srcset="{lisa} 1000w, {lisa500} 500w, {lisa250} 250w"
-								alt="Portrait von Lisa"
-								aspectRatio="1/1"
-								class="rounded-circle img-fluid mb-2"
-								style="width: 200px; height: 200px; object-fit: cover;"
-								loading="lazy"
-							/>
-							<p class="mb-0">Lisa</p>
 						</div>
 						<div class="col-md-4 text-center d-flex flex-column align-items-center">
 							<ProgressiveImage
