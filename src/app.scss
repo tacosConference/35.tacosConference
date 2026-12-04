@@ -333,6 +333,43 @@ body {
 	}
 }
 
+// Using this instead of rainbow-hover for better performance
+.rainbow-ring {
+	position: absolute;
+	inset: -2px;
+	padding: 2px;
+	border-radius: inherit;
+	overflow: hidden;
+	mask:
+		linear-gradient(#fff 0 0) content-box,
+		linear-gradient(#fff 0 0);
+	-webkit-mask-composite: xor;
+	mask-composite: exclude;
+	z-index: 0;
+	pointer-events: none;
+
+	&::before {
+		content: '';
+		position: absolute;
+		top: 0;
+		bottom: 0;
+		left: 0;
+		width: 1600%;
+		background-image: linear-gradient(105deg, red, orange, yellow, red);
+		background-size: 25% 400%;
+		background-position: 0 50%;
+		background-repeat: repeat;
+		animation: rainbowSlide 6s linear infinite;
+		will-change: transform;
+	}
+}
+
+@keyframes rainbowSlide {
+	100% {
+		transform: translateX(-75%);
+	}
+}
+
 #main-container {
 	padding-bottom: 40px;
 }
@@ -356,7 +393,6 @@ body {
 }
 
 .card {
-	backdrop-filter: blur(16px) saturate(180%);
-	background-color: rgba(255, 255, 255, 0.7);
+	background-color: rgba(255, 255, 255, 0.88);
 	border-radius: 12px;
 }

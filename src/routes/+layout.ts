@@ -4,10 +4,9 @@ import { getRandomColor } from '$lib/utils/theme.js';
 export const prerender = true;
 export const trailingSlash = 'always';
 
+let color: string;
+
 export function load({ url }) {
-  let color = getRandomColor();
-  if (!browser) {
-    color = "transparent"
-  }
-	return { url: url.pathname, color };
+  color ??= browser ? getRandomColor() : 'transparent';
+  return { url: url.pathname, color };
 }

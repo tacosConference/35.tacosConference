@@ -37,7 +37,8 @@
 						<Logo withText={false} size="250px" {color} />
 					</span>
 
-					<div class="alert d-flex align-items-start mx-2 my-4 tacos-input-{color} border-0 rainbow-hover" role="alert">
+					<div class="alert d-flex align-items-start mx-2 my-4 tacos-input-{color} border-0" role="alert">
+						<div class="rainbow-ring" aria-hidden="true"></div>
 						<i class="bi {icon[mainPageNoteState]}  fs-4 me-3 flex-shrink-0"></i>
 						<div class="d-flex flex-column">
 							{#if mainPageNoteState === 'showSchedule'}
