@@ -28,3 +28,11 @@ import NextPageButton from '$lib/components/NextPageButton.svelte';
 		</div>
 	</div>
 </div>
+
+<style lang="scss">
+  .text-justify {
+    @media (max-width: 768px) {
+      text-align: start;
+    }
+  }
+</style>
