@@ -44,8 +44,7 @@
 							{#if mainPageNoteState === 'showSchedule'}
 								<p class="h5">{m.schedule_map_info_home()}</p>
 								<p>
-
-									{@html m.schedule_map_info_description_home()}
+									{m.schedule_map_info_description_home()}
 								</p>
 								<LinkButton href="/schedule/" variant="link">{m.go_to_schedule_button()}</LinkButton>
 								<LinkButton href="/map/" variant="link">{m.go_to_map_button()}</LinkButton>
